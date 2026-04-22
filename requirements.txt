@@ -1,0 +1,7 @@
+faiss-cpu==1.9.0.post1
+sentence-transformers==2.7.0
+numpy==1.26.4
+requests==2.32.3
+
+# Model serving: ollama (external install, not a pip package)
+# Install from https://ollama.ai, then: ollama pull mistral:7b-instruct

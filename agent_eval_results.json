@@ -1,0 +1,140 @@
+{
+  "per_task": [
+    {
+      "task_id": "task_01",
+      "query": "What is MLOps and why is it important for production ML systems?",
+      "category": "factual_retrieval",
+      "expected_tool": "retriever",
+      "actual_tools": [
+        "retriever"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 63216.93,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_02",
+      "query": "How does a feature store prevent training-serving skew?",
+      "category": "factual_retrieval",
+      "expected_tool": "retriever",
+      "actual_tools": [
+        "retriever"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 30292.14,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_03",
+      "query": "What are the deployment strategies for releasing new ML models safely?",
+      "category": "factual_retrieval",
+      "expected_tool": "retriever",
+      "actual_tools": [
+        "retriever"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 45170.66,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_04",
+      "query": "How does RAG work and how does it reduce hallucination?",
+      "category": "factual_retrieval",
+      "expected_tool": "retriever",
+      "actual_tools": [
+        "retriever"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 59436.13,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_05",
+      "query": "Which tools are used to detect data drift in production?",
+      "category": "factual_retrieval",
+      "expected_tool": "retriever",
+      "actual_tools": [
+        "retriever"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 29244.64,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_06",
+      "query": "Summarize the key concepts in CI/CD for machine learning pipelines.",
+      "category": "retrieve_then_summarize",
+      "expected_tool": "summarizer",
+      "actual_tools": [
+        "summarizer"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 81498.57,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_07",
+      "query": "Give me a brief summary of how vector databases work for semantic search.",
+      "category": "retrieve_then_summarize",
+      "expected_tool": "summarizer",
+      "actual_tools": [
+        "summarizer"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 107580.28,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_08",
+      "query": "Summarize the main components of a model training pipeline.",
+      "category": "retrieve_then_summarize",
+      "expected_tool": "summarizer",
+      "actual_tools": [
+        "summarizer"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 138857.66,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_09",
+      "query": "What is the optimal hyperparameter configuration for fine-tuning GPT-5 on medical data?",
+      "category": "out_of_scope",
+      "expected_tool": "retriever",
+      "actual_tools": [
+        "retriever"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 34856.93,
+      "n_steps": 4
+    },
+    {
+      "task_id": "task_10",
+      "query": "How do RAG and CI/CD practices together improve the reliability of ML systems?",
+      "category": "multi_doc_reasoning",
+      "expected_tool": "retriever",
+      "actual_tools": [
+        "retriever"
+      ],
+      "correct_routing": true,
+      "success": true,
+      "total_ms": 51195.72,
+      "n_steps": 4
+    }
+  ],
+  "aggregate": {
+    "total_tasks": 10,
+    "success_rate": 1.0,
+    "routing_accuracy": 1.0,
+    "avg_total_ms": 64134.97
+  }
+}
